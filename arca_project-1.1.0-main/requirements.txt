@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+pydantic>=2.6.3
+python-dotenv
+crewai[google-genai]
+pypdf
+google-generativeai
+chromadb-client
+typing-extensions

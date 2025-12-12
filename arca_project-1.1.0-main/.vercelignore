@@ -1,0 +1,10 @@
+# .vercelignore
+venv
+.venv
+env
+__pycache__
+.git
+.cache
+chroma_db
+chroma_data
+*.pyc
